@@ -1,0 +1,19 @@
+antecedent,consequent,support,confidence,lift,conviction
+Internet = oui + Sorties = fréquentes + Échecs passés = au moins 1,Résultat = Échec,0.04,0.656,2.979,2.268
+Absences = rares + Échecs passés = au moins 1,Résultat = Échec,0.051,0.646,2.934,2.205
+En couple = oui + Échecs passés = au moins 1,Résultat = Échec,0.049,0.622,2.823,2.062
+Sorties = fréquentes + Échecs passés = au moins 1,Résultat = Échec,0.05,0.612,2.777,2.008
+Échecs passés = au moins 1 + Étude = < 2h,Résultat = Échec,0.046,0.6,2.723,1.949
+Soutien familial = oui + Vise le supérieur = oui + Échecs passés = au moins 1,Résultat = Échec,0.048,0.588,2.67,1.894
+Internet = oui + Soutien familial = oui + Échecs passés = au moins 1,Résultat = Échec,0.047,0.576,2.617,1.841
+Soutien familial = oui + Échecs passés = au moins 1,Résultat = Échec,0.057,0.571,2.594,1.819
+Internet = oui + Échecs passés = au moins 1,Résultat = Échec,0.071,0.552,2.507,1.741
+Échecs passés = au moins 1,Résultat = Échec,0.097,0.552,2.505,1.74
+Vise le supérieur = non,Résultat = Échec,0.044,0.517,2.346,1.614
+Alcool week-end = faible + Mère = supérieur + Soutien familial = non,Résultat = Réussite,0.05,0.945,1.213,4.039
+Alcool week-end = faible + Mère = supérieur + Sorties = modérées,Résultat = Réussite,0.066,0.945,1.212,4.021
+Internet = oui + Soutien familial = non + Étude = > 5h,Résultat = Réussite,0.048,0.943,1.21,3.892
+Absences = rares + Sorties = modérées + Étude = > 5h,Résultat = Réussite,0.045,0.94,1.206,3.672
+Alcool week-end = faible + Sorties = modérées + Temps libre = peu,Résultat = Réussite,0.045,0.94,1.206,3.672
+Lieu = ville + Mère = supérieur + Sorties = modérées,Résultat = Réussite,0.075,0.94,1.205,3.657
+Mère = supérieur + Sorties = modérées + Échecs passés = aucun,Résultat = Réussite,0.088,0.939,1.204,3.598

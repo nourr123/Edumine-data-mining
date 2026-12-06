@@ -1,0 +1,201 @@
+{
+  "dataset": {
+    "eleves": 1044.0,
+    "taux_reussite": 0.7796934865900383,
+    "moyenne_g3": 11.341954022988507,
+    "abandons": 53.0,
+    "reussite_par_matiere": {
+      "Mathématiques": 0.671,
+      "Portugais": 0.846
+    }
+  },
+  "clustering": {
+    "k": 4,
+    "silhouette": 0.128,
+    "ari_cah": 0.255,
+    "scan": {
+      "k": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "inertie": [
+        10931.862,
+        9869.032,
+        8962.113,
+        8345.462,
+        7968.342,
+        7602.725,
+        7339.822,
+        7117.526,
+        6918.426
+      ],
+      "silhouette": [
+        0.168,
+        0.116,
+        0.128,
+        0.129,
+        0.13,
+        0.12,
+        0.116,
+        0.115,
+        0.106
+      ]
+    },
+    "groupes": [
+      {
+        "id": 1,
+        "nom": "Parents diplômés",
+        "effectif": 369,
+        "reussite": 0.873,
+        "moyenne_g3": 12.64
+      },
+      {
+        "id": 2,
+        "nom": "Fêtards, très sociables",
+        "effectif": 208,
+        "reussite": 0.75,
+        "moyenne_g3": 10.91
+      },
+      {
+        "id": 3,
+        "nom": "Sans projet d'études, déjà en difficulté",
+        "effectif": 88,
+        "reussite": 0.489,
+        "moyenne_g3": 8.38
+      },
+      {
+        "id": 4,
+        "nom": "Milieu modeste",
+        "effectif": 379,
+        "reussite": 0.773,
+        "moyenne_g3": 11.01
+      }
+    ]
+  },
+  "apriori": {
+    "min_support": 0.04,
+    "min_confidence": 0.4,
+    "min_lift": 1.2,
+    "itemsets": 7024,
+    "regles": 18,
+    "regles_candidates": 1920,
+    "top_echec": [
+      {
+        "si": [
+          "Internet = oui",
+          "Sorties = fréquentes",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.04,
+        "confiance": 0.656,
+        "lift": 2.98
+      },
+      {
+        "si": [
+          "Absences = rares",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.051,
+        "confiance": 0.646,
+        "lift": 2.93
+      },
+      {
+        "si": [
+          "En couple = oui",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.049,
+        "confiance": 0.622,
+        "lift": 2.82
+      },
+      {
+        "si": [
+          "Sorties = fréquentes",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.05,
+        "confiance": 0.612,
+        "lift": 2.78
+      },
+      {
+        "si": [
+          "Échecs passés = au moins 1",
+          "Étude = < 2h"
+        ],
+        "support": 0.046,
+        "confiance": 0.6,
+        "lift": 2.72
+      },
+      {
+        "si": [
+          "Soutien familial = oui",
+          "Vise le supérieur = oui",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.048,
+        "confiance": 0.588,
+        "lift": 2.67
+      },
+      {
+        "si": [
+          "Internet = oui",
+          "Soutien familial = oui",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.047,
+        "confiance": 0.576,
+        "lift": 2.62
+      },
+      {
+        "si": [
+          "Soutien familial = oui",
+          "Échecs passés = au moins 1"
+        ],
+        "support": 0.057,
+        "confiance": 0.571,
+        "lift": 2.59
+      }
+    ]
+  },
+  "regression": {
+    "rentrée": {
+      "r2": 0.139,
+      "mae": 2.66,
+      "rmse": 3.65,
+      "cv_r2": 0.216,
+      "coefficients": {
+        "failures": -1.17,
+        "matiere_Math": -0.834,
+        "higher": 0.487,
+        "studytime": 0.39,
+        "schoolsup": -0.384,
+        "address_U": 0.366,
+        "romantic": -0.305,
+        "Medu": 0.284
+      }
+    },
+    "2e trimestre": {
+      "r2": 0.809,
+      "mae": 0.97,
+      "rmse": 1.72,
+      "cv_r2": 0.834,
+      "coefficients": {
+        "G2": 3.012,
+        "G1": 0.489,
+        "matiere_Math": -0.285,
+        "absences": 0.188,
+        "failures": -0.174,
+        "goout": 0.089,
+        "studytime": -0.067,
+        "famsup": 0.066
+      }
+    }
+  }
+}
