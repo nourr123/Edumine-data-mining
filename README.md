@@ -6,8 +6,8 @@ Mini-projet Data Mining · Application web + expérimentation
 
 | | |
 |---|---|
-| **Étudiants** | NOM Prénom · NOM Prénom · NOM Prénom |
-| **Classe** | à compléter |
+| **Étudiants** |Amri Nour · Benali Ikram |
+| **Classe** | 3 DNI 2 |
 | **Algorithmes** | K-means (+ CAH), Apriori, Régression linéaire multiple |
 | **Outils** | Python, pandas, scikit-learn, Streamlit, Plotly |
 
