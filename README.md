@@ -38,9 +38,9 @@ Pour y répondre on combine trois techniques vues en cours, chacune répondant �
 
 | Question | Technique | Chapitre |
 |---|---|---|
-| Quels *types* d'élèves existe-t-il ? | Clustering K-means (comparé à la CAH) | Ch. 4 |
-| Quelles *combinaisons* de facteurs mènent à l'échec ? | Règles d'association, Apriori | Ch. 5 |
-| Quelle *note* peut-on prévoir, et à quel moment ? | Régression linéaire multiple | Ch. 3 |
+| Quels *types* d'élèves existe-t-il ? | Clustering K-means (comparé à la CAH) | 
+| Quelles *combinaisons* de facteurs mènent à l'échec ? | Règles d'association, Apriori | 
+| Quelle *note* peut-on prévoir, et à quel moment ? | Régression linéaire multiple | 
 
 Le tout est réuni dans une application web, avec un **simulateur** : on décrit un élève, l'application le classe dans un profil, estime sa note finale et affiche les règles qui le concernent.
 
