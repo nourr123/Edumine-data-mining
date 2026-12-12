@@ -36,8 +36,8 @@ Un élève en échec en fin d'année, c'est souvent un élève dont les signaux 
 
 Pour y répondre on combine trois techniques vues en cours, chacune répondant à une sous-question :
 
-| Question | Technique | Chapitre |
-|---|---|---|
+| Question | Technique | 
+|---|---|
 | Quels *types* d'élèves existe-t-il ? | Clustering K-means (comparé à la CAH) | 
 | Quelles *combinaisons* de facteurs mènent à l'échec ? | Règles d'association, Apriori | 
 | Quelle *note* peut-on prévoir, et à quel moment ? | Régression linéaire multiple | 
